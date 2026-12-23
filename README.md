@@ -1,0 +1,2 @@
+# youtube-stats
+youtubeのアップロード動画のアナリティクスを自動集計しclaudeで確認できるようにする仕組みづくり
